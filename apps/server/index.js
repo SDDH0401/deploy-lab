@@ -33,7 +33,7 @@ app.get('/db-check',async(req,res) => {
 app.get('/api/records',async(req,res) => {
   try {
     if (!pool) throw Error()
-    const r = await pool.query('SELECT id::text,body,created_at AS "createdAt" FROM records ORDER BY id DESC LIMIT 100')
+    const r = await pool.query('SELECT id::text,body,created_at AS "createdAt" FROM records ORDER BY records.id DESC LIMIT 100')
     res.json({ records:r.rows })
   } catch(e) { res.status(503).json({ error:dbError(e) }) }
 })
