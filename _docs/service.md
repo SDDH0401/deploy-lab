@@ -3,7 +3,7 @@
 
 브라우저 → Express /api/records → PostgreSQL records. Adminer는 DB 확인 도구이며 앱 요청 경로에 들어가지 않는다.
 
-현재 규칙(003 반영): trim 후 2~20자. 로컬 API 검증 완료, 배포 미확인. 실제 작업 뒤 현재 동작과 검증·배포 상태를 갱신한다.
+현재 규칙(003 반영): trim 후 2~20자. 배포(60425b8)·공개 API 검증 완료. 실제 작업 뒤 현재 동작과 검증·배포 상태를 갱신한다.
 
 GET /api/records → 200 {records:[{id,body,createdAt}]} (최신 100개)
 POST /api/records JSON {body:"메모"} → 201 {record:{id,body,createdAt}}, 검증 실패 400, DB 실패 503.

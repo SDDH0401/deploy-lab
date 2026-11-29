@@ -1,6 +1,6 @@
 # 메모 최소 길이 2자
 
-상태: 구현 완료 · 로컬 단위 테스트·직접 API 검증 완료 · 화면 검증 미기록 · 배포 전.
+상태: 구현·배포 완료(60425b8) · 로컬·공개 API 검증 완료 · 화면(PC·휴대폰) 검증 미기록.
 
 [PRD](PRD.md) → [스펙](specs/behavior.md) → [검증](verification.md) → [회고](retrospective.md).
 
